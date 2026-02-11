@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.div1:hover .img1 {
+  translate: -300px;
+  background-color: aqua;
+  border-radius: 50% 0% 0 50%;
+  transition: all 1s;
+}
